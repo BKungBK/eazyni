@@ -1,0 +1,33 @@
+# เครดิตฟอนต์ ภาพ และกราฟิก (Assets & Credits)
+
+ทุกไฟล์ถูกจัดเก็บแบบออฟไลน์ภายในโฟลเดอร์ `assets/` ไม่มีลิงก์ภายนอกขณะนำเสนอ
+
+## ฟอนต์ (Fonts)
+- Inter (Weights 400, 500, 600, 700, 800)
+  แหล่งที่มา: Google Fonts (SIL Open Font License 1.1)
+  ไฟล์: `assets/fonts/inter-*.woff2`
+- IBM Plex Sans Thai (Weights 400, 500, 600, 700)
+  แหล่งที่มา: Google Fonts / IBM Plex (SIL Open Font License 1.1)
+  ไฟล์: `assets/fonts/ibm-plex-sans-thai-*.woff2`
+
+## โมเดล 3 มิติในสไลด์ชุดปัจจุบัน
+- three.js r160 (MIT License, Copyright 2010-2023 three.js authors)
+  แหล่งที่มา: https://github.com/mrdoob/three.js
+  ไฟล์: `assets/3d/three-r160.js`
+- โมเดลหอพัก 4 ชั้น v003 สร้างโดยทีมด้วย Blender และสคริปต์ใน `3d/scripts/`
+  ไฟล์: `assets/3d/dorm4-v003.js` และภาพสำรอง `assets/images/dorm-v003/01-front.webp`
+
+## ภาพประกอบ 3D และภาพจำลองหน้างาน (Generated Visuals)
+หมายเหตุ: ภาพในหัวข้อนี้ใช้กับสไลด์ชุดเก่า สไลด์ชุดปัจจุบันใช้เฉพาะภาพก๊อกน้ำก่อนและหลังซ่อม (สไลด์ 5)
+
+สร้างขึ้นด้วยเครื่องมือ AI Image Generation เพื่อให้โทนสี มุมกล้อง และสไตล์ Apple Glass เข้าชุดกันทั้งเด็ค (ไม่มีโลโก้แบรนด์จริงและไม่มีใบหน้าบุคคล)
+- `assets/images/hero-3d-building.jpg` — ภาพจำลองโมเดลอาคาร 2 ชั้นแบบ 3D Isometric (สไลด์ปก และสไลด์ปิดท้าย)
+- `assets/images/hotel-room-201-cutaway.jpg` — ภาพจำลองโมเดลห้องพักโรงแรม 201 แบบตัดหลังคา (สไลด์ 3, 6, 8)
+- `assets/images/mode-cutaway.jpg` — ภาพจำลองโหมดตัดหลังคาและฝ้า (สไลด์ 5)
+- `assets/images/mode-xray.jpg` — ภาพจำลองโหมด X-Ray โปร่งแสง (สไลด์ 5)
+- `assets/images/mode-exterior.jpg` — ภาพจำลองโหมดดูภายนอกและหลังคา (สไลด์ 5)
+- `assets/images/faucet-leak-before.jpg` — ภาพจำลองก๊อกน้ำห้องน้ำรั่วก่อนซ่อม (สไลด์ 3, 10)
+- `assets/images/faucet-fixed-after.jpg` — ภาพจำลองก๊อกน้ำห้องน้ำหลังซ่อมเสร็จ (สไลด์ 10)
+
+## ไอคอนและกราฟิก UI Mockup
+- ไอคอนเส้นบาง (Thin-line SVG stroke 1.75px) และหน้าจอมือถือ / แชท / Dashboard / แปลน 2D / ไดอะแกรมสถาปัตยกรรม เขียนด้วย HTML/CSS/SVG โดยตรงภายใน `index.html`
